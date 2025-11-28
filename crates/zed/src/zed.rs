@@ -48,6 +48,7 @@ use paths::{
     local_debug_file_relative_path, local_settings_file_relative_path,
     local_tasks_file_relative_path,
 };
+use brand_vault_panel::BrandVaultPanel;
 use project::{DirectoryLister, DisableAiSettings, ProjectItem};
 use project_panel::ProjectPanel;
 use prompt_store::PromptBuilder;
@@ -654,6 +655,7 @@ fn initialize_panels(
             cx.clone(),
         );
         let debug_panel = DebugPanel::load(workspace_handle.clone(), cx);
+        let brand_vault_panel = BrandVaultPanel::load(workspace_handle.clone(), cx.clone());
 
         let (
             project_panel,
@@ -663,6 +665,7 @@ fn initialize_panels(
             channels_panel,
             notification_panel,
             debug_panel,
+            brand_vault_panel,
         ) = futures::try_join!(
             project_panel,
             outline_panel,
@@ -671,6 +674,7 @@ fn initialize_panels(
             channels_panel,
             notification_panel,
             debug_panel,
+            brand_vault_panel,
         )?;
 
         workspace_handle.update_in(cx, |workspace, window, cx| {
@@ -681,6 +685,7 @@ fn initialize_panels(
             workspace.add_panel(channels_panel, window, cx);
             workspace.add_panel(notification_panel, window, cx);
             workspace.add_panel(debug_panel, window, cx);
+            workspace.add_panel(brand_vault_panel, window, cx);
         })?;
 
         fn setup_or_teardown_agent_panel(
@@ -4784,6 +4789,7 @@ mod tests {
             git_ui::init(cx);
             project_panel::init(cx);
             outline_panel::init(cx);
+            brand_vault_panel::init(cx);
             terminal_view::init(cx);
             copilot::copilot_chat::init(
                 app_state.fs.clone(),

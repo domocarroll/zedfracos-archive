@@ -27,7 +27,7 @@
   // Uses Claude CLI (no API key needed - uses your authenticated Claude account)
   "agent_servers": {
     "danni": {
-      "command": "danni",
+      "command": "/home/dom/.local/bin/danni",
       "args": ["acp"],
       "env": {
         // Tell Danni to use Claude CLI provider instead of direct API
