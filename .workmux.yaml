@@ -1,0 +1,18 @@
+# workmux project configuration for SubfracOS
+# Git worktrees + tmux + Claude agents for parallel development
+
+main_branch: main
+
+agent: claude
+
+# Pane layout optimized for Rust development
+panes:
+  - command: <agent>
+    focus: true
+  - split: horizontal
+    command: cargo watch -x check
+
+# Symlink large directories to save space/time
+files:
+  symlink:
+    - target  # Rust build cache (huge)

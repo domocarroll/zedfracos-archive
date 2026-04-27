@@ -1,0 +1,13 @@
+# Video Walkthrough Generator Dependencies
+
+# HTTP client
+httpx>=0.25.0
+
+# E2B Desktop Sandbox
+e2b-desktop>=1.0.0
+
+# Anthropic SDK (for computer use vision)
+anthropic>=0.39.0
+
+# Environment variables
+python-dotenv>=1.0.0

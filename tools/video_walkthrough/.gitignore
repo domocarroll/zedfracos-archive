@@ -1,0 +1,20 @@
+# Environment
+.env
+
+# Output files
+output/
+*.mp4
+*.mp3
+*.wav
+*.png
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Temp files
+*.tmp
+.DS_Store

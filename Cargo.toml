@@ -23,6 +23,7 @@ members = [
     "crates/aws_http_client",
     "crates/bedrock",
     "crates/brand_vault",
+    "crates/brand_vault_core",
     "crates/brand_vault_panel",
     "crates/breadcrumbs",
     "crates/buffer_diff",
@@ -261,6 +262,7 @@ auto_update_ui = { path = "crates/auto_update_ui" }
 aws_http_client = { path = "crates/aws_http_client" }
 bedrock = { path = "crates/bedrock" }
 brand_vault = { path = "crates/brand_vault" }
+brand_vault_core = { path = "crates/brand_vault_core" }
 brand_vault_panel = { path = "crates/brand_vault_panel" }
 breadcrumbs = { path = "crates/breadcrumbs" }
 buffer_diff = { path = "crates/buffer_diff" }

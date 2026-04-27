@@ -2360,21 +2360,25 @@ checksum = "36f64beae40a84da1b4b26ff2761a5b895c12adc41dc25aaee1c4f2bbfe97a6e"
 name = "brand_vault"
 version = "0.1.0"
 dependencies = [
- "anyhow",
+ "brand_vault_core",
  "collections",
  "dirs 4.0.0",
- "fs",
- "fuzzy",
  "gpui",
  "parking_lot",
- "pulldown-cmark 0.12.2",
- "schemars",
- "serde",
  "serde_json",
  "settings",
- "smol",
  "tempfile",
  "util",
+]
+
+[[package]]
+name = "brand_vault_core"
+version = "0.1.0"
+dependencies = [
+ "anyhow",
+ "serde",
+ "serde_json",
+ "tempfile",
  "walkdir",
 ]
 

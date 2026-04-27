@@ -1,0 +1,148 @@
+{
+  "title": "SubfracOS Quick Start",
+  "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+  "voice_settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75,
+    "style": 0.4
+  },
+  "resolution": {
+    "width": 1920,
+    "height": 1080
+  },
+  "scenes": [
+    {
+      "id": "intro",
+      "voiceover": "Welcome to SubfracOS. I'll walk you through the essentials to get you started quickly.",
+      "actions": [
+        {"type": "wait", "duration": 2000}
+      ],
+      "pause_after": 1.0
+    },
+    {
+      "id": "open_folder",
+      "voiceover": "To open a project, go to File, then Open Folder. Or simply drag a folder onto the window.",
+      "actions": [
+        {"type": "hotkey", "keys": ["ctrl", "o"]},
+        {"type": "wait", "duration": 1500},
+        {"type": "click", "target": "file_dialog"},
+        {"type": "wait", "duration": 1000}
+      ],
+      "pause_after": 1.5
+    },
+    {
+      "id": "file_navigation",
+      "voiceover": "The file tree lives in the left sidebar. Click any file to open it. Right-click for more options like rename or delete.",
+      "actions": [
+        {"type": "click", "target": "sidebar_file"},
+        {"type": "wait", "duration": 1000},
+        {"type": "right_click", "target": "sidebar_file"},
+        {"type": "wait", "duration": 1500},
+        {"type": "press", "key": "Escape"}
+      ],
+      "pause_after": 1.0
+    },
+    {
+      "id": "quick_open",
+      "voiceover": "For faster navigation, press Control P to quick-open any file. Just start typing the filename.",
+      "actions": [
+        {"type": "hotkey", "keys": ["ctrl", "p"]},
+        {"type": "wait", "duration": 800},
+        {"type": "type", "text": "main"},
+        {"type": "wait", "duration": 1200},
+        {"type": "press", "key": "Escape"}
+      ],
+      "pause_after": 1.0
+    },
+    {
+      "id": "command_palette",
+      "voiceover": "The command palette is your gateway to every action. Press Control Shift P and search for anything.",
+      "actions": [
+        {"type": "hotkey", "keys": ["ctrl", "shift", "p"]},
+        {"type": "wait", "duration": 800},
+        {"type": "type", "text": "theme"},
+        {"type": "wait", "duration": 1200},
+        {"type": "press", "key": "Escape"}
+      ],
+      "pause_after": 1.0
+    },
+    {
+      "id": "split_view",
+      "voiceover": "Working with multiple files? Drag a tab to the side to split your view, or press Control backslash.",
+      "actions": [
+        {"type": "hotkey", "keys": ["ctrl", "backslash"]},
+        {"type": "wait", "duration": 1500}
+      ],
+      "pause_after": 1.0
+    },
+    {
+      "id": "search",
+      "voiceover": "Find in file with Control F. For project-wide search, use Control Shift F.",
+      "actions": [
+        {"type": "hotkey", "keys": ["ctrl", "shift", "f"]},
+        {"type": "wait", "duration": 800},
+        {"type": "type", "text": "function"},
+        {"type": "wait", "duration": 1200},
+        {"type": "press", "key": "Escape"}
+      ],
+      "pause_after": 1.0
+    },
+    {
+      "id": "agent_intro",
+      "voiceover": "Now for the powerful part. The AI Agent. Open it with Control Shift A, or click the chat icon in the right sidebar.",
+      "actions": [
+        {"type": "hotkey", "keys": ["ctrl", "shift", "a"]},
+        {"type": "wait", "duration": 1500}
+      ],
+      "pause_after": 1.0
+    },
+    {
+      "id": "agent_question",
+      "voiceover": "Ask questions naturally. For example, what does this function do? The agent understands your codebase.",
+      "actions": [
+        {"type": "type", "text": "What does the main function do?"},
+        {"type": "wait", "duration": 1500},
+        {"type": "press", "key": "Return"},
+        {"type": "wait", "duration": 3000}
+      ],
+      "pause_after": 1.5
+    },
+    {
+      "id": "agent_reference",
+      "voiceover": "Use the at symbol to reference specific files. This focuses the agent on exactly what you need.",
+      "actions": [
+        {"type": "type", "text": "@"},
+        {"type": "wait", "duration": 800},
+        {"type": "type", "text": "config"},
+        {"type": "wait", "duration": 1200}
+      ],
+      "pause_after": 1.0
+    },
+    {
+      "id": "agent_edit",
+      "voiceover": "When the agent suggests changes, you'll see a diff. Review it, then click the checkmark to apply.",
+      "actions": [
+        {"type": "wait", "duration": 2000}
+      ],
+      "pause_after": 1.5
+    },
+    {
+      "id": "multiplayer",
+      "voiceover": "For collaboration, sign in with your GitHub account by clicking your avatar. Then share a project link with Control Shift C.",
+      "actions": [
+        {"type": "click", "target": "avatar"},
+        {"type": "wait", "duration": 1500},
+        {"type": "press", "key": "Escape"}
+      ],
+      "pause_after": 1.0
+    },
+    {
+      "id": "outro",
+      "voiceover": "That's the essentials. Explore the command palette to discover more. Happy building.",
+      "actions": [
+        {"type": "wait", "duration": 2000}
+      ],
+      "pause_after": 1.5
+    }
+  ]
+}

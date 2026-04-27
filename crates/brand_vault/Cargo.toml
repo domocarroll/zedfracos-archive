@@ -13,21 +13,14 @@ path = "src/brand_vault.rs"
 doctest = false
 
 [dependencies]
-anyhow.workspace = true
+brand_vault_core.workspace = true
 collections.workspace = true
 dirs.workspace = true
-fs.workspace = true
-fuzzy.workspace = true
 gpui.workspace = true
 parking_lot.workspace = true
-pulldown-cmark.workspace = true
-schemars.workspace = true
-serde.workspace = true
 serde_json.workspace = true
 settings.workspace = true
-smol.workspace = true
 util.workspace = true
-walkdir.workspace = true
 
 [dev-dependencies]
 gpui = { workspace = true, features = ["test-support"] }
